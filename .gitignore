@@ -1,0 +1,26 @@
+.env
+
+# ============================================
+# LARGE DEPENDENCY FOLDERS (AVOID PUSHING)
+# ============================================
+jars/
+node_modules/
+lib/
+external_libs/
+
+# ============================================
+# VIRTUAL ENVIRONMENTS
+# ============================================
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+*/venv/
+*/.venv/
+
+# ============================================
+# JUPYTER NOTEBOOKS
+# ============================================
+.ipynb_checkpoints/

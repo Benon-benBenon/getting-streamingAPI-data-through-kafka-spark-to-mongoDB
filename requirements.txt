@@ -1,0 +1,5 @@
+kafka-python
+ipykernel
+confluent-kafka
+pyspark
+py4j
